@@ -1,1 +1,1 @@
-Wireless DCC [Copyright](./Copyright)
+Wireless DCC [Copyright (c) 2015](./Copyright)
