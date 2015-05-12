@@ -10,5 +10,5 @@ The Decoder project is a full wireless receiver and DCC decoder, supporting dire
 
 More information is at:
 * [DCC Decoder](./DCC Decoder)
-* Transmitter
-* Receiver
+* [Transmitter](./DCC Transmitter)
+* [Receiver](./Receiver)
