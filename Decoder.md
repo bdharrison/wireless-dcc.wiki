@@ -1,4 +1,4 @@
-# DCC Decoder
+# Decoder
 
 This project implements a full wireless receiver and DCC decoder.  It can directly drive a DC motor and up to 7 function outputs.  The current version drives 7 outputs from DCC functions, as described in the [table](./DCC Function Mapping).  One input is reserved for an alternative radio frequency to be selected.
 
