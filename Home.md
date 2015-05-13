@@ -9,6 +9,6 @@ The Transmitter project differs from the magazine article in that up to six push
 The Decoder project is a full wireless receiver and DCC decoder, supporting direct connection to a DC motor and up to 7 outputs controlled by the DCC functions.
 
 More information is at:
-* [DCC Decoder](./DCC Decoder)
-* [Transmitter](./DCC Transmitter)
+* [Decoder](./Decoder)
+* [Transmitter](./Transmitter)
 * [Receiver](./Receiver)
