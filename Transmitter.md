@@ -9,7 +9,7 @@ This DCC transmitter code extends the Garden Railways transmitter with the follo
 
 The hardware is the same as the magazine article with the optional addition of 3 more pushbuttons.  J1 pins 8, 9 & 10 are no longer used for radio channel selection; instead connect them to pushbuttons 5, 4 and 3 respectively.  Hold down pushbuttons 4 & 5 to access DCC functions F4-F12 as shown in the table below, which also shows the function's typical usage with the [DCC decoder](./Decoder) project:
 
-![](../blob/master/Transmitter/Pushbutton%20Labels.tiff?raw=true)
+![](https://raw.githubusercontent.com/bdharrison/wireless-dcc/master/Transmitter/Pushbutton%20Labels.png)
 
     DCC Function    PB0   PB1   PB2   PB3   PB4   PB5   Toggle?
     F0 (lights)      X                                     Y
