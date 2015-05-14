@@ -25,7 +25,9 @@ The default mapping of DCC functions to features is shown in the [table](./DCC F
 * 104B: DCC Function for heavy load, default 9
 * 104C: DCC Function for cab light, default 12 (0C)
 
-A suggested hardware layout is shown on the diagram below.  This includes an array of 7 Darlington transistors to drive outputs.  Note the Darlington chip is mounted underneath the board, to allow room for the connectors on the top side.  
+A suggested hardware layout is shown on the diagram below.  This includes an array of 7 Darlington transistors to drive outputs.  
 
-![](../blob/master/Decoder/DCC-Decoder.png?raw=true)
+![](https://raw.githubusercontent.com/bdharrison/wireless-dcc/master/Decoder/DCC-Decoder.png)
+
+Note the ULQ2001 Darlington array is mounted _underneath_ the board, to allow room for the connectors on the top side.  Pin 1 of this chip is at the bottom edge of the board.  
  
