@@ -10,9 +10,8 @@ Measured power consumption with the suggested components show 80mA drain when pa
 
 The default mapping of DCC functions to features is shown in the [table](./DCC Function Mapping), but these may be easily changed by modifying the constants at the start of the file.  Set the appropriate byte to a value 0-12 to map the corresponding DCC function.  The memory layout is as follows:
 
-`@1040`
-
-`03 00 02 04 00 01 02 FF 06 07 08 09 0C`
+    @1040
+    03 00 02 04 00 01 02 FF 06 07 08 09 0C`
 
 * 1040 & 1041: loco address, default 3 (03 00)
 * 1042: primary radio channel, default 2
