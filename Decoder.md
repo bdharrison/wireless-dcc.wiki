@@ -12,7 +12,7 @@ The default mapping of DCC functions to features is shown in the [table](./DCC F
 
 `@1040`
 
-`03 00 02 04 00 01 02 FF 05 06 08 09 0C`
+`03 00 02 04 00 01 02 FF 06 07 08 09 0C`
 
 * 1040 & 1041: loco address, default 3 (03 00)
 * 1042: primary radio channel, default 2
@@ -21,8 +21,8 @@ The default mapping of DCC functions to features is shown in the [table](./DCC F
 * 1045: DCC Function for bell, default 1
 * 1046: DCC Function for horn, default 2
 * 1047: DCC Function for extra output, default FF turns off and enables sensor input
-* 1048: DCC Function for automatic mode, default 5
-* 1049: DCC Function for shutdown, default 6
+* 1048: DCC Function for shutdown, default 6
+* 1049: DCC Function for automatic mode, default 7
 * 104A: DCC Function for mute sound, default 8
 * 104B: DCC Function for heavy load, default 9
 * 104C: DCC Function for cab light, default 12 (0C)
