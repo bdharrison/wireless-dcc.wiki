@@ -6,9 +6,9 @@
     F2	Horn/Whistle                          P2.2   10	J1-10       2    OUT123	
     F3	*Extra output (alt. to Sensor)        P2.3   11	J2-10       1    SENSOR	
     F4	Unused							
-    F5	Unused	                						
+    F5	Automatic mode	                Y						
     F6	Shutdown                        Y						
-    F7	Automatic mode                  Y							
+    F7  Unused                							
     F8	Audio Mute on/off                     P1.2   4  J1-4        7    OUT7	
     F9	Heavy load on/off               Y						
     F10	Unused							
