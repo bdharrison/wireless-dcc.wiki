@@ -58,3 +58,5 @@ The loco address and radio channel can also be changed using the pushbuttons.  W
 * Hold PB5 and press PB1 = 9
 
 The LED will stop blinking and stay on once 5 digits have been entered.  Alternatively, press PB5 & PB4 together to return to the defaults set in the code file.
+
+The measured power consumption of the transmitter is 14mA at 3.2 V, dropping to around 1uA when in 'sleep' mode.  
