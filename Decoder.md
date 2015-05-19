@@ -6,7 +6,7 @@ One of the outputs can be used as an input for a sensor such as a reed switch or
 
 The decoder will automatically slow down and stop the locomotive if no wireless input is received for 4 seconds.  After 30 seconds all the outputs will be turned off to save power.  The decoder will completely shut down if no radio packets are received in 4 minutes, entering a low power mode with the radio turned off.  This mode can also be triggered with DCC Function 6.  Packets can’t be received in this state.  Toggle the sensor or alt radio input to start up the decoder, or simply power off and on again.  
 
-Measured power consumption with the suggested components show 80mA drain when packets are being received (plus any LEDs, motor, etc.); 24mA with outputs off but radio on; and 5.75mA with the radio off.  This drain is still significant (due to the higher-voltage components and voltage converter) hence a battery on/off switch is recommended.  
+Measured power consumption with the suggested components show 80mA drain at 14V when packets are being received (plus any LEDs, motor, etc.); 24mA with outputs off but radio on; and 5.75mA with the radio off.  This drain is still significant (due to the higher-voltage components and voltage converter) hence a battery on/off switch is recommended.  
 
 The default mapping of DCC functions to features is shown in the [table](./DCC Function Mapping), but these may be easily changed by modifying the constants at the start of the file.  Set the appropriate byte to a value 0-12 to map the corresponding DCC function.  The memory layout is as follows:
 
