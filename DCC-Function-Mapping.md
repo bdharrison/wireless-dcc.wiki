@@ -1,27 +1,28 @@
 
+Note the port mappings have been changed to be the same as the GRW magazine article:
 
-    DCC	Purpose                     Internal  Port  Pin Connector  Out   Out Conn  Resistor
+    DCC	Purpose                     Internal  Port  Pin Connector  
     F0	Lights on/off (fwd & rev)       Y						
-    F1	Bell                                  P2.1   9	J1-9        3    OUT123	
-    F2	Horn/Whistle                          P2.2   10	J1-10       2    OUT123	
-    F3	*Extra output (alt. to Sensor)        P2.3   11	J2-10       1    SENSOR	
+    F1	Bell                                  P1.3   5	J1-5        
+    F2	Horn/Whistle                          P2.6   19	J2-2       
+    F3	Extra output                          P2.2   10	J1-10       
     F4	Unused							
     F5	Automatic mode	                Y						
     F6	Shutdown                        Y						
     F7  Unused                							
-    F8	Audio Mute on/off                     P1.2   4  J1-4        7    OUT7	
+    F8	Audio Mute on/off                     P1.4   6  J1-6	
     F9	Heavy load on/off               Y						
     F10	Unused							
     F11	Unused							
-    F12	Cab lights on/off                     P2.0   8  J1-8        4    LED4         Y
+    F12	Cab lights on/off                     P2.0   8  J1-8
 								
-        Forward light                         P1.3   5  J1-5        6    LED6         Y
-        Reverse light                         P1.4   6  J1-6        5    LED5         Y
-        *Sensor (alt. to Extra Output)	      P2.3   11	J2-10            SENSOR	
+        Forward light                         P1.2   4  J1-4
+        Reverse light                         P2.1   9  J1-9
+        *Sensor (or alt radio channel)	      P2.3   11	J2-10
 								
-        Motor A                               P2.4   12 J2-9        M1   MOTOR	
-        Motor B                               P2.5   13 J2-8        M2   MOTOR	
-        Alt radio channel                     P2.6   19 J2-2             JMPR	
+        Motor A                               P2.4   12 J2-9
+        Motor B                               P2.5   13 J2-8	
+        *Alt radio channel                    P2.3   11 J2-10	
 								
         VCC (3.3V)                                   1  J1-1			
         Radio: GDO2 (& LED)                   P1.0   2  J1-2			
