@@ -6,7 +6,7 @@ There are three parts to the WebController project:
 
 1. An example HTML file to demonstrate the commands; note that this file must be edited to provide your device ID and access token.
 
-
+![](https://raw.githubusercontent.com/bdharrison/wireless-dcc/master/WebController/HTML/ScreenShot.PNG)
 
 
 Detailed instructions coming soon...
