@@ -17,4 +17,4 @@ returns
 
 For test purposes the code echoes the traffic on serial1 to the USB serial connection.  This allows  commands to be seen and sent by attaching a terminal emulator to the Photon serial port.  
 
-See the [HTML example](./WebControl-HTML) for an example posting data to the Photon.  
+See the [HTML example](./WebController-HTML) for an example posting data to the Photon.  
