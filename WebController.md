@@ -1,0 +1,3 @@
+The WebController project has a modified version of the Transmitter project that accepts commands over the serial port instead of using the input buttons and potentiometer. This can run on the unmodified AIR booster pack. A simple example file allows the serial port to be connected to a Photon board from Particle, enabling DCC commands to be sent via web requests. An example HTML file is provided to demonstrate the commands; note that this file must be edited to provide your device ID and access token.
+
+Detailed instructions coming soon...
